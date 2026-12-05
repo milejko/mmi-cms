@@ -28,7 +28,7 @@
     ],
     "require": {
         "mmi/mmi": "^5.0",
-        "phpmailer/phpmailer": "^6.0"
+        "phpmailer/phpmailer": "^7.4.1"
     },
     "autoload": {
         "psr-4": {
